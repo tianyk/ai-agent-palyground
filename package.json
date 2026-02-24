@@ -1,0 +1,24 @@
+{
+  "name": "ai-agent-palyground",
+  "version": "1.0.0",
+  "description": "AI Agent 学习与实验项目，聚焦 claude-agent-sdk、pi-mono 等框架的开发与实践",
+  "homepage": "https://github.com/tianyk/ai-agent-palyground#readme",
+  "bugs": {
+    "url": "https://github.com/tianyk/ai-agent-palyground/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tianyk/ai-agent-palyground.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.52"
+  }
+}
